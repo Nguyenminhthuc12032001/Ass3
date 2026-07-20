@@ -1,0 +1,108 @@
+{"kind":"deck","id":"pr/5oz0kj","name":"Deck"}
+{"kind":"layout","layoutId":"98f80410-c68c-4913-b0ef-b2c5b22d0e43","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"e75d225a-31d7-4963-b02d-d7b206cdf67c","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/9y9oiu","slide":1,"title":"TaskFlow","textShapes":3}
+{"kind":"textbox","id":"sh/i5gnypo3","slide":1,"name":"Title-3-1","text":"TaskFlow","textPreview":"TaskFlow","textChars":8,"textLines":1,"bbox":[41.33,182.55,992,261.57]}
+{"kind":"textbox","id":"sh/5876947u","slide":1,"name":"Subtitle-4-2","text":"Quản lý dự án và công việc nhóm\nReactJS · NodeJS · SQLite","textPreview":"Quản lý dự án và công việc nhóm | ReactJS · NodeJS · SQLite","textChars":57,"textLines":2,"bbox":[41.33,497.87,598.67,113.41]}
+{"kind":"textbox","id":"sh/47y50z69","slide":1,"name":"Subtitle-4-3","text":"SWP492x · ĐỒ ÁN CUỐI KHÓA","textPreview":"SWP492x · ĐỒ ÁN CUỐI KHÓA","textChars":25,"textLines":1,"bbox":[41.33,41.18,598.67,68.15]}
+{"kind":"notes","id":"nt/9y9oiu","slide":1,"text":""}
+{"kind":"slide","id":"sl/byx8s9","slide":2,"title":"02","textShapes":5}
+{"kind":"textbox","id":"sh/x4369cja","slide":2,"name":"Google-Shape-532-p58-2","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/a1snexkj","slide":2,"name":"Google-Shape-533-p58-3","text":"Bài toán không nằm ở “thiếu công cụ”, mà ở dữ liệu bị phân mảnh","textPreview":"Bài toán không nằm ở “thiếu công cụ”, mà ở dữ liệu bị phân mảnh","textChars":63,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"textbox","id":"sh/b21o72l4","slide":2,"name":"Google-Shape-534-p58-4","text":"01\nMất dấu tiến độ\nCông việc nằm rải rác trong chat và bảng tính.","textPreview":"01 | Mất dấu tiến độ | Công việc nằm rải rác trong chat và bảng tính.","textChars":65,"textLines":3,"bbox":[41.33,353.33,374.67,276]}
+{"kind":"textbox","id":"sh/oza5cn2t","slide":2,"name":"Content-Placeholder-1-5","text":"03\nBáo cáo thủ công\nTrưởng nhóm tốn thời gian tổng hợp mỗi ngày.","textPreview":"03 | Báo cáo thủ công | Trưởng nhóm tốn thời gian tổng hợp mỗi ngày.","textChars":64,"textLines":3,"bbox":[864,353.33,374.67,276]}
+{"kind":"textbox","id":"sh/90j65s3y","slide":2,"name":"Content-Placeholder-2-6","text":"02\nKhông rõ trách nhiệm\nThiếu người phụ trách, hạn và trạng thái thống nhất.","textPreview":"02 | Không rõ trách nhiệm | Thiếu người phụ trách, hạn và trạng thái thống nhất.","textChars":76,"textLines":3,"bbox":[452.67,353.33,374.67,276]}
+{"kind":"notes","id":"nt/byx8s9","slide":2,"text":""}
+{"kind":"slide","id":"sl/a2jz0m","slide":3,"title":"03","textShapes":7}
+{"kind":"textbox","id":"sh/69wfydcv","slide":3,"name":"Google-Shape-532-p58-2","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/tc7e9sv6","slide":3,"name":"Google-Shape-533-p58-3","text":"TaskFlow tập trung toàn bộ vòng đời công việc vào một luồng","textPreview":"TaskFlow tập trung toàn bộ vòng đời công việc vào một luồng","textChars":59,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"shape","id":"sh/sbyx0nu1","slide":3,"name":"Rounded-Rectangle-6-4","bbox":[657.68,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/jm5w3yd4","slide":3,"name":"Content-Placeholder-10-5","text":"Kanban\nKéo thả qua 4 trạng thái, phản ánh dữ liệu ngay.","textPreview":"Kanban | Kéo thả qua 4 trạng thái, phản ánh dữ liệu ngay.","textChars":55,"textLines":2,"bbox":[688.89,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/ilwfutcj","slide":3,"name":"Rounded-Rectangle-8-6","bbox":[42.94,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/5one58va","slide":3,"name":"Content-Placeholder-10-7","text":"Dashboard\nTổng việc, tiến độ và quá hạn trong một góc nhìn.","textPreview":"Dashboard | Tổng việc, tiến độ và quá hạn trong một góc nhìn.","textChars":59,"textLines":2,"bbox":[74.15,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/4nexw3up","slide":3,"name":"Rounded-Rectangle-1-8","bbox":[657.68,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/ni9gf2do","slide":3,"name":"Content-Placeholder-10-9","text":"Phân công\nƯu tiên, thời hạn và người phụ trách rõ ràng.","textPreview":"Phân công | Ưu tiên, thời hạn và người phụ trách rõ ràng.","textChars":55,"textLines":2,"bbox":[688.89,489.77,523.56,110.07]}
+{"kind":"shape","id":"sh/2hgf6xc3","slide":3,"name":"Rounded-Rectangle-3-10","bbox":[42.94,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/kjahkz29","slide":3,"name":"Content-Placeholder-10-11","text":"Tìm & lọc\nTìm theo nội dung và lọc theo dự án.","textPreview":"Tìm & lọc | Tìm theo nội dung và lọc theo dự án.","textChars":46,"textLines":2,"bbox":[74.15,489.77,523.56,110.07]}
+{"kind":"textbox","id":"sh/5kjyt43u","slide":3,"name":"Content-Placeholder-15-12","text":"MVP\nMột workspace trực quan cho nhóm 3-30 người, tối ưu thao tác hằng ngày.","textPreview":"MVP | Một workspace trực quan cho nhóm 3-30 người, tối ưu thao tác hằng ngày.","textChars":75,"textLines":2,"bbox":[42.09,111.02,1197.33,106.27]}
+{"kind":"notes","id":"nt/a2jz0m","slide":3,"text":""}
+{"kind":"slide","id":"sl/y6ijp8","slide":4,"title":"04","textShapes":5}
+{"kind":"textbox","id":"sh/6hkjm90j","slide":4,"name":"Google-Shape-532-p58-2","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/t4v2hozu","slide":4,"name":"Google-Shape-533-p58-3","text":"Ba vai trò, một nguồn dữ liệu thống nhất","textPreview":"Ba vai trò, một nguồn dữ liệu thống nhất","textChars":40,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"textbox","id":"sh/s3m1ojip","slide":4,"name":"Google-Shape-534-p58-4","text":"Team Leader\nTạo dự án, giao việc, theo dõi và điều phối.","textPreview":"Team Leader | Tạo dự án, giao việc, theo dõi và điều phối.","textChars":56,"textLines":2,"bbox":[41.33,353.33,374.67,276]}
+{"kind":"textbox","id":"sh/f6dkjyh0","slide":4,"name":"Content-Placeholder-1-5","text":"Administrator\nQuản lý tài khoản và phân quyền ở giai đoạn mở rộng.","textPreview":"Administrator | Quản lý tài khoản và phân quyền ở giai đoạn mở rộng.","textChars":66,"textLines":2,"bbox":[864,353.33,374.67,276]}
+{"kind":"textbox","id":"sh/e54jqt0f","slide":4,"name":"Content-Placeholder-2-6","text":"Team Member\nXem việc, lọc và cập nhật trạng thái.","textPreview":"Team Member | Xem việc, lọc và cập nhật trạng thái.","textChars":49,"textLines":2,"bbox":[452.67,353.33,374.67,276]}
+{"kind":"notes","id":"nt/y6ijp8","slide":4,"text":""}
+{"kind":"slide","id":"sl/cb658o","slide":5,"title":"05","textShapes":7}
+{"kind":"textbox","id":"sh/x0ni1kfq","slide":5,"name":"Google-Shape-532-p58-2","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/axwjqpgz","slide":5,"name":"Google-Shape-533-p58-3","text":"Thiết kế dữ liệu giữ nghiệp vụ đơn giản nhưng chặt chẽ","textPreview":"Thiết kế dữ liệu giữ nghiệp vụ đơn giản nhưng chặt chẽ","textChars":54,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"shape","id":"sh/by50zaxk","slide":5,"name":"Rounded-Rectangle-6-4","bbox":[657.68,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/k3e1wzy1","slide":5,"name":"Content-Placeholder-10-5","text":"MEMBERS\nTên, email duy nhất, vai trò, avatar.","textPreview":"MEMBERS | Tên, email duy nhất, vai trò, avatar.","textChars":45,"textLines":2,"bbox":[688.89,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/l4n254fm","slide":5,"name":"Rounded-Rectangle-8-6","bbox":[42.94,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/y1wjupgb","slide":5,"name":"Content-Placeholder-10-7","text":"PROJECTS\nTên, mô tả, màu nhận diện, ngày tạo.","textPreview":"PROJECTS | Tên, mô tả, màu nhận diện, ngày tạo.","textChars":45,"textLines":2,"bbox":[74.15,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/j25k3uxw","slide":5,"name":"Rounded-Rectangle-1-8","bbox":[657.68,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/07u1kvyx","slide":5,"name":"Content-Placeholder-10-9","text":"Quan hệ\nProject 1-N Task; Member 0-N Task.","textPreview":"Quan hệ | Project 1-N Task; Member 0-N Task.","textChars":42,"textLines":2,"bbox":[688.89,489.77,523.56,110.07]}
+{"kind":"shape","id":"sh/183it0zi","slide":5,"name":"Rounded-Rectangle-3-10","bbox":[42.94,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/xs3ipwze","slide":5,"name":"Content-Placeholder-10-11","text":"TASKS\nDự án, người phụ trách, trạng thái, ưu tiên, hạn.","textPreview":"TASKS | Dự án, người phụ trách, trạng thái, ưu tiên, hạn.","textChars":55,"textLines":2,"bbox":[74.15,489.77,523.56,110.07]}
+{"kind":"textbox","id":"sh/wruhwryt","slide":5,"name":"Content-Placeholder-15-12","text":"SQLITE · 3NF\nKhóa ngoại và CHECK constraints bảo vệ tính toàn vẹn.","textPreview":"SQLITE · 3NF | Khóa ngoại và CHECK constraints bảo vệ tính toàn vẹn.","textChars":66,"textLines":2,"bbox":[42.09,111.02,1197.33,106.27]}
+{"kind":"notes","id":"nt/cb658o","slide":5,"text":""}
+{"kind":"slide","id":"sl/sy076a","slide":6,"title":"06","textShapes":8}
+{"kind":"textbox","id":"sh/e5kbad4b","slide":6,"name":"Slide-Number-Placeholder-3-2","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/18bu5s32","slide":6,"name":"Title-10-3","text":"Luồng triển khai tách rõ giao diện, API và dữ liệu","textPreview":"Luồng triển khai tách rõ giao diện, API và dữ liệu","textChars":50,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"shape","id":"sh/072tcnmh","slide":6,"name":"Google-Shape-2259-p159-4","bbox":[35.46,354.2,1285.61,0.03]}
+{"kind":"shape","id":"sh/nadc72l8","slide":6,"name":"Google-Shape-2260-p159-5","bbox":[35.46,348.58,11.24,11.24]}
+{"kind":"shape","id":"sh/m9kbex4n","slide":6,"name":"Google-Shape-2261-p159-6","bbox":[446.38,348.58,11.24,11.24]}
+{"kind":"shape","id":"sh/9cvu9s3y","slide":6,"name":"Google-Shape-2262-p159-7","bbox":[858.38,348.58,11.24,11.24]}
+{"kind":"textbox","id":"sh/obmtg7md","slide":6,"name":"Content-Placeholder-15-8","text":"01 · React","textPreview":"01 · React","textChars":10,"textLines":1,"bbox":[41.33,298.51,169.33,27.55]}
+{"kind":"textbox","id":"sh/bydcb2l4","slide":6,"name":"Content-Placeholder-15-9","text":"02 · Express","textPreview":"02 · Express","textChars":12,"textLines":1,"bbox":[450.83,298.51,169.33,27.55]}
+{"kind":"textbox","id":"sh/ax4bix4j","slide":6,"name":"Content-Placeholder-15-10","text":"03 · SQLite","textPreview":"03 · SQLite","textChars":11,"textLines":1,"bbox":[863.33,298.51,169.33,27.55]}
+{"kind":"textbox","id":"sh/kfqhkrmx","slide":6,"name":"Text-Placeholder-16-11","text":"Nghiệp vụ\nREST, validation, HTTP status, Helmet và CORS.","textPreview":"Nghiệp vụ | REST, validation, HTTP status, Helmet và CORS.","textChars":56,"textLines":2,"bbox":[453.24,401.33,331.35,166.54]}
+{"kind":"textbox","id":"sh/lgzitwn2","slide":6,"name":"Text-Placeholder-16-12","text":"Trải nghiệm\nResponsive UI, state cục bộ, Kanban kéo thả.","textPreview":"Trải nghiệm | Responsive UI, state cục bộ, Kanban kéo thả.","textChars":56,"textLines":2,"bbox":[41.98,401.33,331.35,166.54]}
+{"kind":"textbox","id":"sh/yd8zih4r","slide":6,"name":"Text-Placeholder-16-13","text":"Lưu trữ\nPrepared statements, transaction seed, foreign keys.","textPreview":"Lưu trữ | Prepared statements, transaction seed, foreign keys.","textChars":60,"textLines":2,"bbox":[858.57,401.33,331.35,166.54]}
+{"kind":"notes","id":"nt/sy076a","slide":6,"text":""}
+{"kind":"slide","id":"sl/5969tk","slide":7,"title":"07","textShapes":7}
+{"kind":"textbox","id":"sh/wnidkj65","slide":7,"name":"Google-Shape-532-p58-2","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/vm9cbep0","slide":7,"name":"Google-Shape-533-p58-3","text":"API REST bao phủ trọn luồng CRUD của MVP","textPreview":"API REST bao phủ trọn luồng CRUD của MVP","textChars":40,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"shape","id":"sh/al0vi9of","slide":7,"name":"Rounded-Rectangle-6-4","bbox":[657.68,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/5cbeho72","slide":7,"name":"Content-Placeholder-10-5","text":"POST\nTạo task và project; trả 201.","textPreview":"POST | Tạo task và project; trả 201.","textChars":34,"textLines":2,"bbox":[688.89,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/kb2doj6h","slide":7,"name":"Rounded-Rectangle-8-6","bbox":[42.94,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/jqtcfepw","slide":7,"name":"Content-Placeholder-10-7","text":"GET\n/tasks · /projects · /members · /stats · /health","textPreview":"GET | /tasks · /projects · /members · /stats · /health","textChars":52,"textLines":2,"bbox":[74.15,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/ipkvmtob","slide":7,"name":"Rounded-Rectangle-1-8","bbox":[657.68,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/lg7u547i","slide":7,"name":"Content-Placeholder-10-9","text":"DELETE\nXóa task; trả 204 hoặc 404.","textPreview":"DELETE | Xóa task; trả 204 hoặc 404.","textChars":34,"textLines":2,"bbox":[688.89,489.77,523.56,110.07]}
+{"kind":"shape","id":"sh/0vydcz6d","slide":7,"name":"Rounded-Rectangle-3-10","bbox":[42.94,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/2x8f2xcf","slide":7,"name":"Content-Placeholder-10-11","text":"PATCH\nCập nhật trạng thái hoặc chi tiết task.","textPreview":"PATCH | Cập nhật trạng thái hoặc chi tiết task.","textChars":45,"textLines":2,"bbox":[74.15,489.77,523.56,110.07]}
+{"kind":"textbox","id":"sh/3ihgv2dk","slide":7,"name":"Content-Placeholder-15-12","text":"9 ENDPOINTS\nJSON rõ ràng, lỗi có status phù hợp và dữ liệu đầu vào được kiểm tra.","textPreview":"9 ENDPOINTS | JSON rõ ràng, lỗi có status phù hợp và dữ liệu đầu vào được kiểm tra.","textChars":81,"textLines":2,"bbox":[42.09,111.02,1197.33,106.27]}
+{"kind":"notes","id":"nt/5969tk","slide":7,"text":""}
+{"kind":"slide","id":"sl/htfrcx","slide":8,"title":"08","textShapes":5}
+{"kind":"textbox","id":"sh/zeds7ux8","slide":8,"name":"Google-Shape-532-p58-2","text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/kfmtgzet","slide":8,"name":"Google-Shape-533-p58-3","text":"Kiểm thử xác nhận cả tính đúng và khả năng bàn giao","textPreview":"Kiểm thử xác nhận cả tính đúng và khả năng bàn giao","textChars":51,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"textbox","id":"sh/lgva94fe","slide":8,"name":"Google-Shape-534-p58-4","text":"8/8\nAPI tests\nCRUD, validation, email trùng, enum và 404 đều pass.","textPreview":"8/8 | API tests | CRUD, validation, email trùng, enum và 404 đều pass.","textChars":66,"textLines":3,"bbox":[41.33,353.33,374.67,276]}
+{"kind":"textbox","id":"sh/6h4bi9wj","slide":8,"name":"Content-Placeholder-1-5","text":"14\ntest cases\nBao gồm responsive, kéo thả và xử lý lỗi.","textPreview":"14 | test cases | Bao gồm responsive, kéo thả và xử lý lỗi.","textChars":55,"textLines":3,"bbox":[864,353.33,374.67,276]}
+{"kind":"textbox","id":"sh/7idsbux4","slide":8,"name":"Content-Placeholder-2-6","text":"Production\nbuild\nVite build thành công, không có lỗi biên dịch.","textPreview":"Production | build | Vite build thành công, không có lỗi biên dịch.","textChars":63,"textLines":3,"bbox":[452.67,353.33,374.67,276]}
+{"kind":"notes","id":"nt/htfrcx","slide":8,"text":""}
+{"kind":"slide","id":"sl/0bsa1m","slide":9,"title":"09","textShapes":7}
+{"kind":"textbox","id":"sh/q1sryxc3","slide":9,"name":"Google-Shape-532-p58-2","text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/d43atsbe","slide":9,"name":"Google-Shape-533-p58-3","text":"MVP đã hoàn thành; lộ trình tiếp theo tập trung vào vận hành thật","textPreview":"MVP đã hoàn thành; lộ trình tiếp theo tập trung vào vận hành thật","textChars":65,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"shape","id":"sh/c3a907ut","slide":9,"name":"Rounded-Rectangle-6-4","bbox":[657.68,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/3y1snitc","slide":9,"name":"Content-Placeholder-10-5","text":"Cộng tác\nBình luận, file, thông báo và realtime.","textPreview":"Cộng tác | Bình luận, file, thông báo và realtime.","textChars":48,"textLines":2,"bbox":[688.89,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/ixsrudcr","slide":9,"name":"Rounded-Rectangle-8-6","bbox":[42.94,248.8,580.99,172]}
+{"kind":"textbox","id":"sh/p0japsbi","slide":9,"name":"Content-Placeholder-10-7","text":"Xác thực\nJWT/OAuth và phân quyền theo vai trò.","textPreview":"Xác thực | JWT/OAuth và phân quyền theo vai trò.","textChars":46,"textLines":2,"bbox":[74.15,279.77,523.56,110.07]}
+{"kind":"shape","id":"sh/4za9wnux","slide":9,"name":"Rounded-Rectangle-1-8","bbox":[657.68,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/vah8jitg","slide":9,"name":"Content-Placeholder-10-9","text":"Chất lượng\nE2E, load test, CI/CD và monitoring.","textPreview":"Chất lượng | E2E, load test, CI/CD và monitoring.","textChars":47,"textLines":2,"bbox":[688.89,489.77,523.56,110.07]}
+{"kind":"shape","id":"sh/u98rqdcv","slide":9,"name":"Rounded-Rectangle-3-10","bbox":[42.94,458.8,580.99,172]}
+{"kind":"textbox","id":"sh/03eds361","slide":9,"name":"Content-Placeholder-10-11","text":"Quy mô\nPostgreSQL, cache và audit log.","textPreview":"Quy mô | PostgreSQL, cache và audit log.","textChars":38,"textLines":2,"bbox":[74.15,489.77,523.56,110.07]}
+{"kind":"textbox","id":"sh/l47el87m","slide":9,"name":"Content-Placeholder-15-12","text":"KẾT QUẢ\nSản phẩm chạy được, có source, CSDL, SRS, kiến trúc, test và tài liệu.","textPreview":"KẾT QUẢ | Sản phẩm chạy được, có source, CSDL, SRS, kiến trúc, test và tài liệu.","textChars":78,"textLines":2,"bbox":[42.09,111.02,1197.33,106.27]}
+{"kind":"notes","id":"nt/0bsa1m","slide":9,"text":""}
+{"kind":"slide","id":"sl/5zq7g7","slide":10,"title":"Sản phẩm thực tế sẵn sàng cho phần demo","textShapes":4}
+{"kind":"textbox","id":"sh/psrepsnu","slide":10,"text":"Sản phẩm thực tế sẵn sàng cho phần demo","textPreview":"Sản phẩm thực tế sẵn sàng cho phần demo","textChars":39,"textLines":1,"bbox":[41,36,1198,74]}
+{"kind":"textbox","id":"sh/250vexo3","slide":10,"text":"Dashboard và Kanban sử dụng chung dữ liệu từ REST API và SQLite.","textPreview":"Dashboard và Kanban sử dụng chung dữ liệu từ REST API và SQLite.","textChars":64,"textLines":1,"bbox":[41,103,1198,42]}
+{"kind":"textbox","id":"sh/xwbetcnq","slide":10,"text":"Dashboard · KPI và tiến độ","textPreview":"Dashboard · KPI và tiến độ","textChars":26,"textLines":1,"bbox":[41,610,578,34]}
+{"kind":"textbox","id":"sh/at0vix4f","slide":10,"text":"Kanban · tìm kiếm, lọc và kéo thả","textPreview":"Kanban · tìm kiếm, lọc và kéo thả","textChars":33,"textLines":1,"bbox":[661,610,578,34]}
+{"kind":"image","id":"im/6hgj65s3","slide":10,"name":"","geometry":"roundRect","alt":"Dashboard TaskFlow","bbox":[41,165,578,435]}
+{"kind":"image","id":"im/18r2lkrq","slide":10,"name":"","geometry":"roundRect","alt":"Bảng Kanban TaskFlow","bbox":[661,165,578,435]}
+{"kind":"notes","id":"nt/5zq7g7","slide":10,"text":""}
+{"kind":"slide","id":"sl/tdhnev","slide":11,"title":"Sẵn sàng demo","textShapes":3}
+{"kind":"textbox","id":"sh/h0rihg7m","slide":11,"name":"Title-3-1","text":"Sẵn sàng demo","textPreview":"Sẵn sàng demo","textChars":13,"textLines":1,"bbox":[41.33,182.55,992,261.57]}
+{"kind":"textbox","id":"sh/ux0j6lob","slide":11,"name":"Subtitle-4-2","text":"15 phút trình bày\n25 phút phản biện\nSource + tài liệu đầy đủ","textPreview":"15 phút trình bày | 25 phút phản biện | Source + tài liệu đầy đủ","textChars":60,"textLines":3,"bbox":[41.33,522.13,374.67,113.41]}
+{"kind":"textbox","id":"sh/fy90fqpw","slide":11,"name":"Subtitle-4-3","text":"TASKFLOW","textPreview":"TASKFLOW","textChars":8,"textLines":1,"bbox":[41.33,41.18,169.33,68.15]}
+{"kind":"notes","id":"nt/tdhnev","slide":11,"text":""}
